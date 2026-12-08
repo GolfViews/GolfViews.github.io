@@ -135,7 +135,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <nav aria-label="Primary" class="hidden md:flex items-center gap-7">
           <a href="#community" data-design-text-token="label-lg" data-en="Community" data-ru="Сообщество" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Community</a>
           <a href="#location" data-design-text-token="label-lg" data-en="Location" data-ru="Расположение" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Location</a>
-          <a href="#layouts" data-design-text-token="label-lg" data-en="Layouts" data-ru="Планировки" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Layouts</a>
           <a href="#amenities" data-design-text-token="label-lg" data-en="Amenities" data-ru="Удобства" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Amenities</a>
         </nav>
 
@@ -199,7 +198,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <!-- COMPONENT: card-qr -->
               <article data-component-id="card-qr" data-component-type="card" data-component-variant="elevated" class="w-full max-w-sm rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-8 flex flex-col items-center text-center gap-5 shadow-sm">
                 <div class="w-56 h-56 rounded-lg bg-light-surface-container-lowest p-3 border border-light-outline-variant flex items-center justify-center">
-                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAXEMJgrHeOCgfddTdLnlDz7LRl77hEh_eeKd4xfaCp3GvCn89BowHu3eRKXFn_tVUh-ITfKkTToMMULGnaXwVTL3_Htp825cWWJHFRNl4mp3ZRstrICxBYbmfG6a5rIKfJkB4PHX6r6w7O_IQtgS3sYfPkQGnrjfQa_TyGQ3Tj8oC8roCcH_NwxLIQuOSKDbknGZjD44gLha2gPLvprzOLHhADzQ98JkV2kdFsek1Kxfw2SjnwkffkVgQ" alt="QR code for @GOLF_VIEWS_RU Telegram community group" class="w-full h-full object-contain rounded-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAWLui04rb1T1tskY2wPdENUlqdlwpHCdLVqrRUVMDQQDJt2iAXarNkCe66Z1SpaMTllcqUmEUs2DBqLRt-2TKi1-giCVBtXLMkwNYGs3XgFG261hmMZe-giaICxWAastF8Jg-6f0WzTm8TAVUfOz3_9GvTRsJ4bPGPEZ9CFsSbJQVwLAVHn7s8ho7auyRB1UXbCWLea-tWjMjB3mvdI_c73pzmWgstMYA4Vp9YurXWFLM7Ojt_Q-R3qEw" alt="QR code for @GOLF_VIEWS_RU Telegram community group" class="w-full h-full object-contain rounded-sm">
                 </div>
 
                 <div class="flex flex-col items-center gap-2">
@@ -213,23 +212,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </section>
 
-      <!-- Location Section (NEW) -->
+      <!-- Location Section (Map) -->
       <section id="location" class="py-16 md:py-24 bg-light-surface-container-low">
         <div class="max-w-[1200px] mx-auto px-page-margin">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
 
-            <!-- Left Column: Stylized Map Graphic -->
-            <div class="lg:col-span-7">
-              <div class="relative rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m13!1m8!1m3!1d14454.664851333786!2d55.1544!3d25.0793!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjXCsDA0JzQ1LjUiTiA1NcKwMDknMTUuOCJF!5e0!3m2!1sen!2sus!4v1796687927502!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-                <div class="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded bg-light-primary px-3.5 py-2 text-light-on-primary shadow-sm">
-                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span>
-                  <span data-design-text-token="label-sm" class="font-label text-label-sm">JLT, Cluster Z</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Right Column: Location Description -->
+            <!-- Left Column: Location Description -->
             <div class="lg:col-span-5 flex flex-col gap-6">
               <h2 data-design-text-token="headline-lg" data-en="Location" data-ru="Расположение" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Location</h2>
 
@@ -255,69 +243,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </ul>
             </div>
 
-          </div>
-        </div>
-      </section>
-
-      <!-- Floor Plans / Layouts Section (NEW) -->
-      <section id="layouts" class="py-16 md:py-24 bg-light-surface">
-        <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col gap-10">
-          <div class="max-w-2xl">
-            <h2 data-design-text-token="headline-lg" data-en="Available Layouts" data-ru="Планировки" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Available Layouts</h2>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
-
-            <!-- Studio -->
-            <article data-component-id="card-layout" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
-              <div class="bg-light-surface-container-low p-4 border-b border-light-outline-variant">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmt1xahbpmGkk9q5X_PbBxDOZUQOT1s8jr3lqVvbWvwWikOD_TATuKcHtpm8ke3630FWWigdb5XJhLVHRGIjhKWUi0rJgNM9U_F-rIY_9fLaIVxu9gZ0L4I_H2UkEi8fcNT6iTKxeIYbcKwFFQ1H3vBaNiSxGTou74fq0Gw9Lr82GPCOObvpBeCEBZjHNe_2kcq4OakmL8DRd9gtfLWwrQ-sjc-f8vKjIcydQAWuy7NSq75bOT9_gS" alt="Studio apartment floor plan sketch" class="w-full aspect-[4/3] object-cover rounded-sm">
+            <!-- Right Column: Responsive Google Map -->
+            <div class="lg:col-span-7">
+              <div class="rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m13!1m8!1m3!1d14454.664851333786!2d55.1544!3d25.0793!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjXCsDA0JzQ1LjUiTiA1NcKwMDknMTUuOCJF!5e0!3m2!1sen!2sus!4v1796687927502!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" class="w-full min-h-[340px] md:min-h-[450px] block" title="Golf Views Seven City Location Map"></iframe>
               </div>
-              <div class="p-5 flex flex-col gap-2 flex-1">
-                <h3 data-design-text-token="title-md" data-en="Studio" data-ru="Студия" class="font-headline text-title-md text-light-on-surface">Studio</h3>
-                <p data-design-text-token="body-md" data-en="Smart open-plan living with fitted kitchen and private balcony." data-ru="Удобная студия с открытой планировкой, кухней и балконом." class="font-body text-body-md text-light-on-surface-variant text-pretty">Smart open-plan living with fitted kitchen and private balcony.</p>
-              </div>
-            </article>
-
-            <!-- 1-Bedroom -->
-            <article data-component-id="card-layout" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
-              <div class="bg-light-surface-container-low p-4 border-b border-light-outline-variant">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIKqgh8XlUTm-rWUBuNJXWVSwMuEnA_6iS4Bd-82kgK42FpnLMm2VJ4Qf3BVX0E3hGBfy9x93x1oFmJr-lhu_Rc67mg1fT51NgC8YTdIDtZEXxFeVq8QnvGZfAVbg8VREpY5YRxQJ43b0UzcQun8ZNv9JjyDROwjJ72zOBxvAYD_eS4H_3nwNvqc8XZmHbSaKcL4d1biuFPpSCnOvCtp0mFr-ytToBJiksL-8el_QLz1mq98g" alt="1-Bedroom apartment floor plan sketch" class="w-full aspect-[4/3] object-cover rounded-sm">
-              </div>
-              <div class="p-5 flex flex-col gap-2 flex-1">
-                <h3 data-design-text-token="title-md" data-en="1-Bedroom Apartment" data-ru="Апартаменты с 1 спальней" class="font-headline text-title-md text-light-on-surface">1-Bedroom Apartment</h3>
-                <p data-design-text-token="body-md" data-en="Spacious living area, en-suite bedroom, and balcony with golf view." data-ru="Просторная гостиная, спальня и балкон с видом на гольф-поле." class="font-body text-body-md text-light-on-surface-variant text-pretty">Spacious living area, en-suite bedroom, and balcony with golf view.</p>
-              </div>
-            </article>
-
-            <!-- 2-Bedroom -->
-            <article data-component-id="card-layout" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
-              <div class="bg-light-surface-container-low p-4 border-b border-light-outline-variant">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA4JcZ3LJPMju1CDR4MVipXz0lxOuQ402KROlZV0ZcOEyIDBZzsYYKYiWT88bzLnhXodJIumATQ3PeF1eJOvFRf3Yrxrw9EVDfx6XmybDOG8lWt7ij1hDI6FZv_1fs0hj24kov-gnov_FPQ0lgZBQIj6MrdGwfkORyQ3Qf4-zb5n0uC9TDLPwktaNkwXFzVC8WlpMF7JDt-iRErXayp9hRDRlCN0c4ZFEimoJmhr0uPhBwT1Uc" alt="2-Bedroom apartment floor plan sketch" class="w-full aspect-[4/3] object-cover rounded-sm">
-              </div>
-              <div class="p-5 flex flex-col gap-2 flex-1">
-                <h3 data-design-text-token="title-md" data-en="2-Bedroom Apartment" data-ru="Апартаменты с 2 спальнями" class="font-headline text-title-md text-light-on-surface">2-Bedroom Apartment</h3>
-                <p data-design-text-token="body-md" data-en="Corner layout with dining lounge, two bedrooms, and wide terrace." data-ru="Угловая планировка с гостиной, двумя спальнями и широкой террасой." class="font-body text-body-md text-light-on-surface-variant text-pretty">Corner layout with dining lounge, two bedrooms, and wide terrace.</p>
-              </div>
-            </article>
-
-            <!-- 3-Bedroom -->
-            <article data-component-id="card-layout" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
-              <div class="bg-light-surface-container-low p-4 border-b border-light-outline-variant">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCDcQ23owXz6mIFLCtb6Gr3TLGckTBRRkPcaoythqWBkLQL9PybnRnXUOcjM4D54fMPBCCAwVUfuKFw1yQoL9W8_bv93tW_cLoi1Jnmv02ObYHwTqAwW_gab-jCrPvieUUlbmL-vs0agI3xMIFwTA0dZzEiCK6r38mDSYXrUjpnqrPj_ZCT9iPd1qq8S2virjlXuEiVU9ZOXwTWM7L0YbHezCQobB_8TL0vTs8kxhBJRngQc-g" alt="3-Bedroom apartment floor plan sketch" class="w-full aspect-[4/3] object-cover rounded-sm">
-              </div>
-              <div class="p-5 flex flex-col gap-2 flex-1">
-                <h3 data-design-text-token="title-md" data-en="3-Bedroom Apartment" data-ru="Апартаменты с 3 спальнями" class="font-headline text-title-md text-light-on-surface">3-Bedroom Apartment</h3>
-                <p data-design-text-token="body-md" data-en="Expansive family residence with panoramic golf and Marina views." data-ru="Просторная семейная резиденция с панорамным видом на гольф и Марину." class="font-body text-body-md text-light-on-surface-variant text-pretty">Expansive family residence with panoramic golf and Marina views.</p>
-              </div>
-            </article>
+            </div>
 
           </div>
         </div>
       </section>
 
       <!-- Building Amenities Section -->
-      <section id="amenities" class="py-16 md:py-24 bg-light-surface-container-low">
+      <section id="amenities" class="py-16 md:py-24 bg-light-surface">
         <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col gap-10">
           <div class="max-w-2xl">
             <h2 data-design-text-token="headline-lg" data-en="Building Amenities" data-ru="Удобства в здании" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Building Amenities</h2>
