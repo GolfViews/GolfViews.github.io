@@ -128,19 +128,26 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
           <div class="flex flex-col min-w-0">
             <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface leading-tight text-balance">Golf Views Seven City</span>
-            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">JLT Community Hub</span>
+            <span data-design-text-token="label-sm" data-en="JLT Community Hub" data-ru="Портал жильцов JLT" class="font-label text-label-sm text-light-on-surface-variant">JLT Community Hub</span>
           </div>
         </a>
 
-        <nav aria-label="Primary" class="hidden md:flex items-center gap-8">
-          <a href="#community" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Community</a>
-          <a href="#about" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">About</a>
-          <a href="#amenities" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Amenities</a>
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-7">
+          <a href="#community" data-design-text-token="label-lg" data-en="Community" data-ru="Сообщество" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Community</a>
+          <a href="#location" data-design-text-token="label-lg" data-en="Location" data-ru="Расположение" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Location</a>
+          <a href="#layouts" data-design-text-token="label-lg" data-en="Layouts" data-ru="Планировки" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Layouts</a>
+          <a href="#amenities" data-design-text-token="label-lg" data-en="Amenities" data-ru="Удобства" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Amenities</a>
         </nav>
 
-        <a href="#community" data-component-id="button-primary-nav" data-component-type="button" data-component-variant="primary" class="shrink-0 inline-flex items-center justify-center rounded bg-gold px-3.5 sm:px-4 py-2.5 text-on-gold transition-colors duration-state-change ease-state-change hover:bg-gold-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
-          <span data-design-text-token="label-lg" class="font-label text-label-lg">Join Group</span>
-        </a>
+        <!-- Language Switcher (EN / RU) -->
+        <div role="group" aria-label="Language switcher" class="shrink-0 inline-flex items-center rounded bg-light-surface-container-low border border-light-outline-variant p-1 gap-1">
+          <button type="button" data-lang-btn="en" aria-pressed="true" class="px-2.5 py-1 rounded-sm bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">EN</span>
+          </button>
+          <button type="button" data-lang-btn="ru" aria-pressed="false" class="px-2.5 py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">RU</span>
+          </button>
+        </div>
       </div>
     </header>
 
@@ -148,41 +155,41 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- Hero Section -->
       <section class="relative overflow-hidden bg-light-primary">
-        <img src="main-view.jpg" alt="Aerial view of Golf Views Seven City residential towers with rooftop infinity pools in JLT, Dubai" class="absolute inset-0 w-full h-full object-cover object-center">
-        <div class="absolute inset-0 bg-gradient-to-r from-light-primary/95 via-light-primary/75 to-light-primary/35"></div>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCKVn8S2-jljjtwtzT2wQwKEoZOPyEizzwCc6AhtEu5-hNIr65a88C4o4ZyWN4N1a2IJiExMwj0GaVKcXFqUYXOoenOh3vFdr0Jj_ae1R92BpAF9kflGXwsKBGyGoOO7rmULLFirsVkEVdOf3Lr1F2Jz0cz8od_DdA3AjOrLps6x1-Ncih9WGTNSqgKYyJPOQNvvgGtK1c79f_BVA5O_E8yc09wTs67XjQI8Vk6dkt5SWHl7d4hvYhBvYh" alt="Golf Views Seven City residential towers overlooking JLT, Dubai" class="absolute inset-0 w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-gradient-to-r from-light-primary/95 via-light-primary/80 to-light-primary/35"></div>
 
         <div class="relative z-10 max-w-[1200px] mx-auto px-page-margin py-20 md:py-28 lg:py-32">
           <div class="max-w-2xl flex flex-col items-start gap-6">
-            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">Welcome to Golf Views Seven City</h1>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" data-en="Welcome to Golf Views Seven City" data-ru="Добро пожаловать в Golf Views Seven City" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">Welcome to Golf Views Seven City</h1>
 
-            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary/90 max-w-prose text-pretty">The official community portal for residents of Golf Views Seven City, JLT. Connect, share, and stay updated.</p>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" data-en="The community portal for residents of Golf Views Seven City, JLT. Connect, share, and stay updated." data-ru="Портал для жителей Golf Views Seven City, JLT. Общайтесь, делитесь и будьте в курсе." class="font-body text-body-lg text-light-on-primary/90 max-w-prose text-pretty">The community portal for residents of Golf Views Seven City, JLT. Connect, share, and stay updated.</p>
 
             <div class="pt-2">
               <!-- COMPONENT: button-with-icon -->
-              <a href="https://t.me/golfviewssevencity" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2.5 rounded bg-gold px-7 py-4 text-on-gold shadow-sm transition-colors duration-state-change ease-state-change hover:bg-gold-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-primary">
+              <a href="https://t.me/golf_views_ru" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2.5 rounded bg-gold px-7 py-4 text-on-gold shadow-sm transition-colors duration-state-change ease-state-change hover:bg-gold-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-primary">
                 <span class="material-symbols-outlined text-[20px]" aria-hidden="true">send</span>
-                <span data-design-text-token="label-lg" class="font-label text-label-lg">Join Telegram Group</span>
+                <span data-design-text-token="label-lg" data-en="Join Telegram Group" data-ru="Вступить в Telegram-группу" class="font-label text-label-lg">Join Telegram Group</span>
               </a>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Community Section (The Core) -->
+      <!-- Community & QR Code Section -->
       <section id="community" class="py-16 md:py-24 bg-light-surface">
         <div class="max-w-[1200px] mx-auto px-page-margin">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
 
             <!-- Left Column: Purpose & Invitation -->
             <div class="lg:col-span-7 flex flex-col gap-5">
-              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Connect with Your Neighbors</h2>
+              <h2 data-design-text-token="headline-lg" data-en="Connect with Your Neighbors" data-ru="Общайтесь с соседями" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Connect with Your Neighbors</h2>
 
-              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">This group is created by and for the owners and residents of Golf Views Seven City. Discuss building matters, share recommendations, organize community events, and get to know your neighbors in JLT.</p>
+              <p data-design-text-token="body-lg" data-en="This group is created by and for the owners and residents of Golf Views Seven City. Join your neighbors to discuss building matters, share local recommendations, organize community events, and stay connected in JLT." data-ru="Эта группа создана собственниками и жителями Golf Views Seven City. Присоединяйтесь к соседям, чтобы обсуждать вопросы дома, делиться рекомендациями, организовывать встречи и оставаться на связи в JLT." class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">This group is created by and for the owners and residents of Golf Views Seven City. Join your neighbors to discuss building matters, share local recommendations, organize community events, and stay connected in JLT.</p>
 
               <div class="pt-2 flex flex-wrap items-center gap-4">
-                <a href="https://t.me/golfviewssevencity" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded bg-light-primary px-6 py-3.5 text-light-on-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                <a href="https://t.me/golf_views_ru" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded bg-light-primary px-6 py-3.5 text-light-on-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
                   <span class="material-symbols-outlined text-[20px]" aria-hidden="true">forum</span>
-                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Join Telegram Group</span>
+                  <span data-design-text-token="label-lg" data-en="Join Telegram Group" data-ru="Вступить в Telegram-группу" class="font-label text-label-lg">Join Telegram Group</span>
                 </a>
               </div>
             </div>
@@ -191,13 +198,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="lg:col-span-5 flex justify-center lg:justify-end">
               <!-- COMPONENT: card-qr -->
               <article data-component-id="card-qr" data-component-type="card" data-component-variant="elevated" class="w-full max-w-sm rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-8 flex flex-col items-center text-center gap-5 shadow-sm">
-                <div class="w-56 h-56 rounded-lg bg-light-surface-container-low p-3 border border-light-outline-variant flex items-center justify-center">
-                  <img src="GolfViewRu.jpg" alt="QR code to join the Golf Views Seven City Telegram community group" class="w-full h-full object-contain rounded-sm">
+                <div class="w-56 h-56 rounded-lg bg-light-surface-container-lowest p-3 border border-light-outline-variant flex items-center justify-center">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAXEMJgrHeOCgfddTdLnlDz7LRl77hEh_eeKd4xfaCp3GvCn89BowHu3eRKXFn_tVUh-ITfKkTToMMULGnaXwVTL3_Htp825cWWJHFRNl4mp3ZRstrICxBYbmfG6a5rIKfJkB4PHX6r6w7O_IQtgS3sYfPkQGnrjfQa_TyGQ3Tj8oC8roCcH_NwxLIQuOSKDbknGZjD44gLha2gPLvprzOLHhADzQ98JkV2kdFsek1Kxfw2SjnwkffkVgQ" alt="QR code for @GOLF_VIEWS_RU Telegram community group" class="w-full h-full object-contain rounded-sm">
                 </div>
 
                 <div class="flex flex-col items-center gap-2">
-                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Scan to join</span>
-                  <a href="https://t.me/golfviewssevencity" target="_blank" rel="noopener noreferrer" data-design-text-token="body-md" class="font-body text-body-md text-light-primary underline underline-offset-4 hover:text-light-secondary transition-colors duration-state-change ease-state-change py-1">Or click here to open the link directly</a>
+                  <span data-design-text-token="title-md" data-en="Scan to join" data-ru="Наведите камеру, чтобы присоединиться" class="font-title text-title-md text-light-on-surface">Scan to join</span>
+                  <a href="https://t.me/golf_views_ru" target="_blank" rel="noopener noreferrer" data-design-text-token="body-md" data-en="Or click here" data-ru="Или нажмите здесь" class="font-body text-body-md text-light-primary underline underline-offset-4 hover:text-light-secondary transition-colors duration-state-change ease-state-change py-1">Or click here</a>
                 </div>
               </article>
             </div>
@@ -206,56 +213,102 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </section>
 
-      <!-- About the Building Section (Quick Facts) -->
-      <section id="about" class="py-16 md:py-24 bg-light-surface-container-low">
+      <!-- Location Section (NEW) -->
+      <section id="location" class="py-16 md:py-24 bg-light-surface-container-low">
+        <div class="max-w-[1200px] mx-auto px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <!-- Left Column: Stylized Map Graphic -->
+            <div class="lg:col-span-7">
+              <div class="relative rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAmL6Olu0RnuHKp3MxKEJXuejxAoIyKQu7OSg8bCHjGVY851GjnmUb7fJTT6k4nPa6tMuerxpMMI4ZXnKssa3iecromO1iOkEe7_2CPOn2XSM24_dE-lkrGdKKqVv6WJ8GVGqxJnUMGXt6P8z5aL2JelDx_x3XA7_skFnFOQwIgnB319jiGRJub0ISINxQcQ9kpUbD-T7_9lk6qRT5T9LlpCZt-80YiVkHwCI6e357r0kvZleyCTegdt9kt" alt="Map of Golf Views Seven City in JLT Cluster Z near golf courses, Metro Station, and Dubai Marina" class="w-full aspect-video object-cover">
+                <div class="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded bg-light-primary px-3.5 py-2 text-light-on-primary shadow-sm">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">JLT, Cluster Z</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Location Description -->
+            <div class="lg:col-span-5 flex flex-col gap-6">
+              <h2 data-design-text-token="headline-lg" data-en="Location" data-ru="Расположение" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Location</h2>
+
+              <p data-design-text-token="body-lg" data-en="Located in Cluster Z, JLT, with the easiest access to the community. Enjoy proximity to two championship golf courses (5 min), Metro Station (8 min), Palm Jumeirah (10 min), and Dubai Marina." data-ru="Расположение в Cluster Z, JLT, с самым удобным доступом. Рядом два чемпионских гольф-поля (5 мин), станция метро (8 мин), Palm Jumeirah (10 мин) и Dubai Marina." class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Located in Cluster Z, JLT, with the easiest access to the community. Enjoy proximity to two championship golf courses (5 min), Metro Station (8 min), Palm Jumeirah (10 min), and Dubai Marina.</p>
+
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                <li class="flex items-center gap-3 rounded bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3">
+                  <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">golf_course</span>
+                  <span data-design-text-token="label-sm" data-en="5 min · Golf Courses" data-ru="5 мин · Гольф-поля" class="font-label text-label-sm text-light-on-surface tabular-nums">5 min · Golf Courses</span>
+                </li>
+                <li class="flex items-center gap-3 rounded bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3">
+                  <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">train</span>
+                  <span data-design-text-token="label-sm" data-en="8 min · Metro Station" data-ru="8 мин · Метро" class="font-label text-label-sm text-light-on-surface tabular-nums">8 min · Metro Station</span>
+                </li>
+                <li class="flex items-center gap-3 rounded bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3">
+                  <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">beach_access</span>
+                  <span data-design-text-token="label-sm" data-en="10 min · Palm Jumeirah" data-ru="10 мин · Palm Jumeirah" class="font-label text-label-sm text-light-on-surface tabular-nums">10 min · Palm Jumeirah</span>
+                </li>
+                <li class="flex items-center gap-3 rounded bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3">
+                  <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">directions_boat</span>
+                  <span data-design-text-token="label-sm" data-en="Dubai Marina Nearby" data-ru="Рядом с Dubai Marina" class="font-label text-label-sm text-light-on-surface">Dubai Marina Nearby</span>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Floor Plans / Layouts Section (NEW) -->
+      <section id="layouts" class="py-16 md:py-24 bg-light-surface">
         <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col gap-10">
           <div class="max-w-2xl">
-            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">About Golf Views Seven City</h2>
+            <h2 data-design-text-token="headline-lg" data-en="Available Layouts" data-ru="Планировки" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Available Layouts</h2>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 items-stretch">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
 
-            <!-- Card 1: Developer -->
-            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col gap-4">
-              <div class="w-11 h-11 rounded bg-light-surface-variant text-light-primary flex items-center justify-center">
-                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">apartment</span>
+            <!-- Studio -->
+            <article data-component-id="card-layout" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+              <div class="bg-light-surface-container-low p-4 border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmt1xahbpmGkk9q5X_PbBxDOZUQOT1s8jr3lqVvbWvwWikOD_TATuKcHtpm8ke3630FWWigdb5XJhLVHRGIjhKWUi0rJgNM9U_F-rIY_9fLaIVxu9gZ0L4I_H2UkEi8fcNT6iTKxeIYbcKwFFQ1H3vBaNiSxGTou74fq0Gw9Lr82GPCOObvpBeCEBZjHNe_2kcq4OakmL8DRd9gtfLWwrQ-sjc-f8vKjIcydQAWuy7NSq75bOT9_gS" alt="Studio apartment floor plan sketch" class="w-full aspect-[4/3] object-cover rounded-sm">
               </div>
-              <div class="flex flex-col gap-1">
-                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Developer</span>
-                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Seven Tides</h3>
+              <div class="p-5 flex flex-col gap-2 flex-1">
+                <h3 data-design-text-token="title-md" data-en="Studio" data-ru="Студия" class="font-headline text-title-md text-light-on-surface">Studio</h3>
+                <p data-design-text-token="body-md" data-en="Smart open-plan living with fitted kitchen and private balcony." data-ru="Удобная студия с открытой планировкой, кухней и балконом." class="font-body text-body-md text-light-on-surface-variant text-pretty">Smart open-plan living with fitted kitchen and private balcony.</p>
               </div>
             </article>
 
-            <!-- Card 2: Location -->
-            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col gap-4">
-              <div class="w-11 h-11 rounded bg-light-surface-variant text-light-primary flex items-center justify-center">
-                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">location_on</span>
+            <!-- 1-Bedroom -->
+            <article data-component-id="card-layout" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+              <div class="bg-light-surface-container-low p-4 border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIKqgh8XlUTm-rWUBuNJXWVSwMuEnA_6iS4Bd-82kgK42FpnLMm2VJ4Qf3BVX0E3hGBfy9x93x1oFmJr-lhu_Rc67mg1fT51NgC8YTdIDtZEXxFeVq8QnvGZfAVbg8VREpY5YRxQJ43b0UzcQun8ZNv9JjyDROwjJ72zOBxvAYD_eS4H_3nwNvqc8XZmHbSaKcL4d1biuFPpSCnOvCtp0mFr-ytToBJiksL-8el_QLz1mq98g" alt="1-Bedroom apartment floor plan sketch" class="w-full aspect-[4/3] object-cover rounded-sm">
               </div>
-              <div class="flex flex-col gap-1">
-                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Location</span>
-                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">JLT, Cluster Z</h3>
-              </div>
-            </article>
-
-            <!-- Card 3: Units -->
-            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col gap-4">
-              <div class="w-11 h-11 rounded bg-light-surface-variant text-light-primary flex items-center justify-center">
-                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">home</span>
-              </div>
-              <div class="flex flex-col gap-1">
-                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Units</span>
-                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Studios to 3-Bedroom Apartments</h3>
+              <div class="p-5 flex flex-col gap-2 flex-1">
+                <h3 data-design-text-token="title-md" data-en="1-Bedroom Apartment" data-ru="Апартаменты с 1 спальней" class="font-headline text-title-md text-light-on-surface">1-Bedroom Apartment</h3>
+                <p data-design-text-token="body-md" data-en="Spacious living area, en-suite bedroom, and balcony with golf view." data-ru="Просторная гостиная, спальня и балкон с видом на гольф-поле." class="font-body text-body-md text-light-on-surface-variant text-pretty">Spacious living area, en-suite bedroom, and balcony with golf view.</p>
               </div>
             </article>
 
-            <!-- Card 4: Key Feature -->
-            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col gap-4">
-              <div class="w-11 h-11 rounded bg-light-surface-variant text-light-primary flex items-center justify-center">
-                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">star</span>
+            <!-- 2-Bedroom -->
+            <article data-component-id="card-layout" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+              <div class="bg-light-surface-container-low p-4 border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA4JcZ3LJPMju1CDR4MVipXz0lxOuQ402KROlZV0ZcOEyIDBZzsYYKYiWT88bzLnhXodJIumATQ3PeF1eJOvFRf3Yrxrw9EVDfx6XmybDOG8lWt7ij1hDI6FZv_1fs0hj24kov-gnov_FPQ0lgZBQIj6MrdGwfkORyQ3Qf4-zb5n0uC9TDLPwktaNkwXFzVC8WlpMF7JDt-iRErXayp9hRDRlCN0c4ZFEimoJmhr0uPhBwT1Uc" alt="2-Bedroom apartment floor plan sketch" class="w-full aspect-[4/3] object-cover rounded-sm">
               </div>
-              <div class="flex flex-col gap-1">
-                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Key Feature</span>
-                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Golf Course &amp; Marina Views</h3>
+              <div class="p-5 flex flex-col gap-2 flex-1">
+                <h3 data-design-text-token="title-md" data-en="2-Bedroom Apartment" data-ru="Апартаменты с 2 спальнями" class="font-headline text-title-md text-light-on-surface">2-Bedroom Apartment</h3>
+                <p data-design-text-token="body-md" data-en="Corner layout with dining lounge, two bedrooms, and wide terrace." data-ru="Угловая планировка с гостиной, двумя спальнями и широкой террасой." class="font-body text-body-md text-light-on-surface-variant text-pretty">Corner layout with dining lounge, two bedrooms, and wide terrace.</p>
+              </div>
+            </article>
+
+            <!-- 3-Bedroom -->
+            <article data-component-id="card-layout" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+              <div class="bg-light-surface-container-low p-4 border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCDcQ23owXz6mIFLCtb6Gr3TLGckTBRRkPcaoythqWBkLQL9PybnRnXUOcjM4D54fMPBCCAwVUfuKFw1yQoL9W8_bv93tW_cLoi1Jnmv02ObYHwTqAwW_gab-jCrPvieUUlbmL-vs0agI3xMIFwTA0dZzEiCK6r38mDSYXrUjpnqrPj_ZCT9iPd1qq8S2virjlXuEiVU9ZOXwTWM7L0YbHezCQobB_8TL0vTs8kxhBJRngQc-g" alt="3-Bedroom apartment floor plan sketch" class="w-full aspect-[4/3] object-cover rounded-sm">
+              </div>
+              <div class="p-5 flex flex-col gap-2 flex-1">
+                <h3 data-design-text-token="title-md" data-en="3-Bedroom Apartment" data-ru="Апартаменты с 3 спальнями" class="font-headline text-title-md text-light-on-surface">3-Bedroom Apartment</h3>
+                <p data-design-text-token="body-md" data-en="Expansive family residence with panoramic golf and Marina views." data-ru="Просторная семейная резиденция с панорамным видом на гольф и Марину." class="font-body text-body-md text-light-on-surface-variant text-pretty">Expansive family residence with panoramic golf and Marina views.</p>
               </div>
             </article>
 
@@ -263,54 +316,54 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </section>
 
-      <!-- Features / Amenities Section -->
-      <section id="amenities" class="py-16 md:py-24 bg-light-surface">
+      <!-- Building Amenities Section -->
+      <section id="amenities" class="py-16 md:py-24 bg-light-surface-container-low">
         <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col gap-10">
           <div class="max-w-2xl">
-            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Building Amenities</h2>
+            <h2 data-design-text-token="headline-lg" data-en="Building Amenities" data-ru="Удобства в здании" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Building Amenities</h2>
           </div>
 
           <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            <li class="flex items-center gap-4 rounded-lg bg-light-surface-container-low p-5 border border-light-outline-variant">
+            <li class="flex items-center gap-4 rounded-lg bg-light-surface-container-lowest p-5 border border-light-outline-variant">
               <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
                 <span class="material-symbols-outlined text-[20px]" aria-hidden="true">pool</span>
               </div>
-              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Multiple swimming pools (including infinity pool)</span>
+              <span data-design-text-token="title-md" data-en="Multiple swimming pools (including infinity pool)" data-ru="Несколько бассейнов (включая инфинити-бассейн)" class="font-title text-title-md text-light-on-surface">Multiple swimming pools (including infinity pool)</span>
             </li>
 
-            <li class="flex items-center gap-4 rounded-lg bg-light-surface-container-low p-5 border border-light-outline-variant">
+            <li class="flex items-center gap-4 rounded-lg bg-light-surface-container-lowest p-5 border border-light-outline-variant">
               <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
                 <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fitness_center</span>
               </div>
-              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">State-of-the-art gymnasium &amp; health club</span>
+              <span data-design-text-token="title-md" data-en="State-of-the-art gymnasium &amp; health club" data-ru="Современный тренажерный зал и фитнес-клуб" class="font-title text-title-md text-light-on-surface">State-of-the-art gymnasium &amp; health club</span>
             </li>
 
-            <li class="flex items-center gap-4 rounded-lg bg-light-surface-container-low p-5 border border-light-outline-variant">
+            <li class="flex items-center gap-4 rounded-lg bg-light-surface-container-lowest p-5 border border-light-outline-variant">
               <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
                 <span class="material-symbols-outlined text-[20px]" aria-hidden="true">storefront</span>
               </div>
-              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">150,000 sq ft of retail space (hypermarket, dining)</span>
+              <span data-design-text-token="title-md" data-en="150,000 sq ft of retail space (hypermarket, dining)" data-ru="Торговая галерея (гипермаркет, кафе и рестораны)" class="font-title text-title-md text-light-on-surface">150,000 sq ft of retail space (hypermarket, dining)</span>
             </li>
 
-            <li class="flex items-center gap-4 rounded-lg bg-light-surface-container-low p-5 border border-light-outline-variant">
+            <li class="flex items-center gap-4 rounded-lg bg-light-surface-container-lowest p-5 border border-light-outline-variant">
               <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
                 <span class="material-symbols-outlined text-[20px]" aria-hidden="true">deck</span>
               </div>
-              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Rooftop terraces with panoramic views</span>
+              <span data-design-text-token="title-md" data-en="Rooftop terraces with panoramic views" data-ru="Террасы на крыше с панорамными видами" class="font-title text-title-md text-light-on-surface">Rooftop terraces with panoramic views</span>
             </li>
 
-            <li class="flex items-center gap-4 rounded-lg bg-light-surface-container-low p-5 border border-light-outline-variant">
+            <li class="flex items-center gap-4 rounded-lg bg-light-surface-container-lowest p-5 border border-light-outline-variant">
               <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
                 <span class="material-symbols-outlined text-[20px]" aria-hidden="true">child_care</span>
               </div>
-              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Children’s play areas &amp; nursery</span>
+              <span data-design-text-token="title-md" data-en="Children’s play areas &amp; nursery" data-ru="Детские игровые площадки и детский сад" class="font-title text-title-md text-light-on-surface">Children’s play areas &amp; nursery</span>
             </li>
 
-            <li class="flex items-center gap-4 rounded-lg bg-light-surface-container-low p-5 border border-light-outline-variant">
+            <li class="flex items-center gap-4 rounded-lg bg-light-surface-container-lowest p-5 border border-light-outline-variant">
               <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
                 <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified_user</span>
               </div>
-              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">24/7 security &amp; concierge</span>
+              <span data-design-text-token="title-md" data-en="24/7 security &amp; concierge" data-ru="Круглосуточная охрана и консьерж" class="font-title text-title-md text-light-on-surface">24/7 security &amp; concierge</span>
             </li>
           </ul>
         </div>
@@ -322,14 +375,45 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <footer class="bg-light-primary text-light-on-primary py-10">
       <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
         <div class="flex flex-col gap-1">
-          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Golf Views Seven City Community</span>
-          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary/80">© 2026 Golf Views Seven City Community</span>
+          <span data-design-text-token="title-md" data-en="Golf Views Seven City Community" data-ru="Сообщество Golf Views Seven City" class="font-title text-title-md text-light-on-primary">Golf Views Seven City Community</span>
+          <span data-design-text-token="label-sm" data-en="© 2026 Golf Views Seven City Community" data-ru="© 2026 Сообщество Golf Views Seven City" class="font-label text-label-sm text-light-on-primary/80">© 2026 Golf Views Seven City Community</span>
         </div>
-        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary/85">This is a community-run page. Not an official management page.</p>
+        <p data-design-text-token="body-md" data-en="This is a community-run page. Not an official management page." data-ru="Страница управляется сообществом жильцов." class="font-body text-body-md text-light-on-primary/85">This is a community-run page. Not an official management page.</p>
       </div>
     </footer>
 
   </div>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('[data-lang-btn]');
+      const translatables = document.querySelectorAll('[data-en][data-ru]');
+
+      function setLanguage(lang) {
+        document.documentElement.lang = lang;
+        translatables.forEach(function (el) {
+          el.textContent = el.getAttribute('data-' + lang) || el.textContent;
+        });
+        buttons.forEach(function (btn) {
+          const isActive = btn.getAttribute('data-lang-btn') === lang;
+          btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+          if (isActive) {
+            btn.classList.add('bg-light-primary', 'text-light-on-primary');
+            btn.classList.remove('text-light-on-surface-variant');
+          } else {
+            btn.classList.remove('bg-light-primary', 'text-light-on-primary');
+            btn.classList.add('text-light-on-surface-variant');
+          }
+        });
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLanguage(btn.getAttribute('data-lang-btn'));
+        });
+      });
+    })();
+  </script>
 
 
 </body></html>
